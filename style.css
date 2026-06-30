@@ -1,0 +1,33 @@
+.a1{
+    background-image: url(./imgs/zavod\ OLIS\ viveska\ 1.png);
+    width: 880px;
+    height: 500px;
+    border-radius: 10px;
+}
+.a9{
+    background-image: url(./imeges/image\ 13.png);
+    width: 800px;
+    height: 700px;
+    border-radius: 10px;
+}
+.a10{
+    background-image: url(./imeges/image\ 24.png);
+    width: 750px;
+    height: 800px;
+    border-radius: 10px;
+}
+.a23{
+    background-image: url(./imeges/gandum10.png);
+    width: 100%;
+    height: 70%;
+    padding: 40px;
+}
+
+@media(max-width:640px){
+    .a1{
+        width: 4320px; 
+    }
+    .a23{
+        height: 150%;
+    }
+}
